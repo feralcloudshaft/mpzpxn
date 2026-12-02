@@ -1,0 +1,34 @@
+{
+  "id": "agent-connect",
+  "kind": "app",
+  "name": "Agent Connect",
+  "summary": "Your messaging channels, added when you need them.",
+  "description": "Connect the 33 integrations provided by the existing Agent Connect package. Telegram and Discord use its Node transports; other channels retain their optional isolated Python setup. Adding the app does not sign in to a new account or install Python providers. Voice notes on Telegram and WhatsApp are written out on your computer and answered with a voice note. Previously enabled channels can resume after restart. Your channel settings and history stay when you remove it.",
+  "icon": "message",
+  "maker": "Girru",
+  "version": "0.4.0",
+  "updated": "2026-12-05",
+  "category": "productivity",
+  "permissions": [
+    "Connects the channels you explicitly enable",
+    "Keeps existing channel settings and delivery history",
+    "Provides restricted channel send tools for your agents"
+  ],
+  "worksWith": [],
+  "languages": [
+    "English"
+  ],
+  "pricing": {
+    "model": "free"
+  },
+  "images": [
+    {
+      "src": "media/cover-v1.jpg",
+      "alt": "A golden Girru mascot coordinating messaging services with purple teammates."
+    },
+    {
+      "src": "media/screenshot-workspace-v1.png",
+      "alt": "Actual Girru Agent Connect screenshot: Telegram setup in a separate local demo workspace. No account keys or trusted sender IDs have been entered."
+    }
+  ]
+}

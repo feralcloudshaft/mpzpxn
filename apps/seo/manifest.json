@@ -1,0 +1,39 @@
+{
+  "id": "seo",
+  "kind": "app",
+  "name": "Marketing",
+  "summary": "Connect SEO Agent reports and approved social publishing.",
+  "description": "Connect your existing SEO Agent account using OAuth. Read its sites and Search Console reports, view social connections, and prepare explicitly approved social posts through its MCP tools. Publishing requires separate permission, host configuration and platform approval. Existing local SEO records are preserved. No account connection or publication happens when adding the app.",
+  "icon": "search",
+  "maker": "Girru",
+  "version": "1.2.2",
+  "updated": "2026-11-27",
+  "category": "marketing",
+  "permissions": [
+    "Connects only to SEO Agent, and to a local development origin only when the operator explicitly enables it",
+    "Stores each user's SEO Agent OAuth connection encrypted through Girru",
+    "Reads selected-workspace website reports and social connection status",
+    "Adds optional publication tools requiring per-call approval and explicit SEO Agent write permission"
+  ],
+  "worksWith": [
+    "SEO Agent",
+    "agent-connect-dpro"
+  ],
+  "languages": [
+    "English"
+  ],
+  "pricing": {
+    "model": "free"
+  },
+  "hidden": false,
+  "images": [
+    {
+      "src": "media/cover-v1.jpg",
+      "alt": "Girru mascots planning content around a calendar and campaign desk."
+    },
+    {
+      "src": "media/screenshot-workspace-v1.png",
+      "alt": "Marketing interface screenshot: the original application component connected to a separate real Girru backend, showing its account connection screen with no connected marketing account."
+    }
+  ]
+}

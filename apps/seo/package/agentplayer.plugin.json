@@ -1,0 +1,29 @@
+{
+  "id": "seo",
+  "name": "Marketing",
+  "description": "SEO Agent account connection, website reports and user-approved social publishing over MCP",
+  "version": "1.2.2",
+  "type": "tool",
+  "author": "Girru",
+  "main": "index.js",
+  "routeAccess": "authenticated",
+  "publicRoutes": [
+    "/oauth/google/callback",
+    "/marketing/callback",
+    "/marketing/open"
+  ],
+  "permissions": [
+    "network",
+    "database",
+    "tools",
+    "credentials"
+  ],
+  "frontendRoutes": [
+    {
+      "path": "/dashboard/ext/seo",
+      "name": "Marketing",
+      "icon": "Search",
+      "position": "main"
+    }
+  ]
+}

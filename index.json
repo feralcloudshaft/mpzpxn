@@ -1,0 +1,5098 @@
+{
+  "schema": 1,
+  "featured": "genvr",
+  "collections": [
+    {
+      "id": "made-by-girru",
+      "title": "Made by Girru",
+      "items": [
+        "agent-connect",
+        "browser",
+        "code",
+        "genvr",
+        "seo",
+        "terminal",
+        "waf-security"
+      ]
+    },
+    {
+      "id": "new",
+      "title": "New in the store",
+      "items": [
+        "health-vietnam",
+        "genvr",
+        "aimlapi",
+        "seo-agent",
+        "agent-connect",
+        "browser",
+        "seo",
+        "waf-security",
+        "code",
+        "3d-artist",
+        "account-manager",
+        "accountant"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "agent-connect",
+      "kind": "app",
+      "source": "girru",
+      "name": "Agent Connect",
+      "summary": "Your messaging channels, added when you need them.",
+      "description": "Connect the 33 integrations provided by the existing Agent Connect package. Telegram and Discord use its Node transports; other channels retain their optional isolated Python setup. Adding the app does not sign in to a new account or install Python providers. Voice notes on Telegram and WhatsApp are written out on your computer and answered with a voice note. Previously enabled channels can resume after restart. Your channel settings and history stay when you remove it.",
+      "icon": "message",
+      "maker": "Girru",
+      "verified": true,
+      "version": "0.4.0",
+      "updated": "2026-12-05",
+      "category": "productivity",
+      "permissions": [
+        "Connects the channels you explicitly enable",
+        "Keeps existing channel settings and delivery history",
+        "Provides restricted channel send tools for your agents"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      },
+      "package": {
+        "files": [
+          {
+            "path": "agentplayer.plugin.json",
+            "sha256": "750eadfa335b488d2ea214c0be81cf7b9d964d0fd027fb71ce154cc6c5ad8790",
+            "size": 581
+          },
+          {
+            "path": "index.js",
+            "sha256": "142a4b1ed593e4331ecf3723df973ec366ba20ec5d7e0517054bd69acd61d270",
+            "size": 3971
+          },
+          {
+            "path": "package.json",
+            "sha256": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+            "size": 18
+          },
+          {
+            "path": "runtime-packages.npm",
+            "sha256": "dbc13cf10437a7ee30107767bb0de919b1428afddad028528732f93c4dd41a76",
+            "size": 10978
+          },
+          {
+            "path": "tools.js",
+            "sha256": "df04b5ee9bb91819e82bb03843f384876d02d9e7816a7a87df898b11e3f8f9cb",
+            "size": 1618
+          }
+        ],
+        "sha256": "42818a3d4e0b32499485f5c21c8c94fd00fe45c8cd70b8744a13e81e1c618f8b"
+      },
+      "images": [
+        {
+          "path": "apps/agent-connect/media/cover-v1.jpg",
+          "sha256": "23772191d6eaea41568cfaf66f1089aca1d8e824706fc13348da6bf63ea624a3",
+          "size": 132206,
+          "type": "image/jpeg",
+          "alt": "A golden Girru mascot coordinating messaging services with purple teammates."
+        },
+        {
+          "path": "apps/agent-connect/media/screenshot-workspace-v1.png",
+          "sha256": "4bd9a01f343e973baaa6c428ee63ccac6f8a74dd5b892797ee414511d90e7ca6",
+          "size": 160608,
+          "type": "image/png",
+          "alt": "Actual Girru Agent Connect screenshot: Telegram setup in a separate local demo workspace. No account keys or trusted sender IDs have been entered."
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "kind": "app",
+      "source": "girru",
+      "name": "Browser",
+      "summary": "Browse the web inside Girru, with your agents in their own tabs.",
+      "description": "A browser drawn inside the Girru window: tabs, a start page with your shortcuts, a bookmarks bar, Girru's chat beside the page and developer tools. Each agent works in a tab of its own, with its own sign-ins and public web addresses only, while you watch and can take over. Site permissions, downloads and anything an agent may not decide alone are asked of you in Girru. Programs on this computer such as Playwright can use Browser tabs of their own through a private address. Nothing is downloaded: Browser uses the Chromium inside Girru, and existing browser profiles, cookies and passwords are never imported.",
+      "icon": "globe",
+      "maker": "Girru",
+      "verified": true,
+      "version": "2.0.0",
+      "updated": "2026-12-01",
+      "category": "productivity",
+      "permissions": [
+        "Agents browse in tabs of their own, with their own sign-ins and public web addresses only",
+        "You see agent tabs and can take any of them over",
+        "Site permissions and downloads ask you in Girru",
+        "Agents change your start page or bookmarks only after you agree",
+        "Does not import existing browser profiles, cookies or passwords"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      },
+      "package": {
+        "files": [
+          {
+            "path": "agentplayer.plugin.json",
+            "sha256": "35328cf90726dfe63cb62a24798f34c27f522e2c51de15f4f0f6941fecd77244",
+            "size": 144
+          },
+          {
+            "path": "app-host.npm",
+            "sha256": "3ae73de8b97a73782057796044b15315c1ee6b9b814da36408b5da9d34a66dd0",
+            "size": 63
+          },
+          {
+            "path": "index.js",
+            "sha256": "318fd8ada7937b4a1b296ec91228664da2817cc8f702c88024a1c2cd4578148d",
+            "size": 5878
+          },
+          {
+            "path": "package.json",
+            "sha256": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+            "size": 18
+          }
+        ],
+        "sha256": "cc5f9569cc59e71a45721dd35841f4fe3ce31f3a71c77aa35e0e0810fed3a9a8"
+      },
+      "images": [
+        {
+          "path": "apps/browser/media/cover-v1.jpg",
+          "sha256": "9261735461cd081eb80a8799364c68f2ea5e6acf6f5b732fe46a390bb24a469f",
+          "size": 128143,
+          "type": "image/jpeg",
+          "alt": "Girru mascots researching with a sculptural purple browser window."
+        },
+        {
+          "path": "apps/browser/media/screenshot-new-tab-v2.png",
+          "sha256": "2b0af77e26b5ccb9a857de69737cd84e3ce66ce46f395403dfa8afaf7b078a0d",
+          "size": 63915,
+          "type": "image/png",
+          "alt": "Actual Girru Browser screenshot showing its dark new-tab page, address bar, search field and shortcut tiles."
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "kind": "app",
+      "source": "girru",
+      "name": "Code",
+      "summary": "The project editor beside your chats.",
+      "description": "A full code editor inside the Girru desktop app: open a project folder, edit its files and switch back to your chats without losing what is open.",
+      "icon": "code",
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.1",
+      "updated": "2026-11-04",
+      "category": "developer",
+      "permissions": [
+        "Opens only in the Girru desktop app",
+        "Edits files in the project folder you open"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      },
+      "runtime": {
+        "version": "1.0.1",
+        "protocolVersion": 1,
+        "archives": {
+          "darwin-arm64": {
+            "url": "https://github.com/9mtm/nabu-code/releases/download/code-v1.0.1/girru-code-1.0.1-darwin-arm64.tar.gz",
+            "sha256": "cc75a40c46ea4a0802057b87fe71b347b5021f3369ed62db4477dc81bde9306d",
+            "size": 444906451
+          },
+          "darwin-x64": {
+            "url": "https://github.com/9mtm/nabu-code/releases/download/code-v1.0.1/girru-code-1.0.1-darwin-x64.tar.gz",
+            "sha256": "00822cf2e06d114203ae3088cb3849e7b01be7f87b38977f4e8879a15a7a0911",
+            "size": 465273261
+          },
+          "win32-x64": {
+            "url": "https://github.com/9mtm/nabu-code/releases/download/code-v1.0.1/girru-code-1.0.1-win32-x64.tar.gz",
+            "sha256": "8d9d19a0958ccd49c20adedd78a19d1aa6c8d34cb8a821c258135f9babc2e20f",
+            "size": 539719975
+          },
+          "linux-x64": {
+            "url": "https://github.com/9mtm/nabu-code/releases/download/code-v1.0.1/girru-code-1.0.1-linux-x64.tar.gz",
+            "sha256": "0050e157d54c49e36f08f428cf5b74c786240a3d50fabb467131e512bc4795ed",
+            "size": 453098780
+          }
+        }
+      },
+      "images": [
+        {
+          "path": "apps/code/media/cover-v1.jpg",
+          "sha256": "97633e3a895d5bc69951f8777e79989f4bf217fc1d4dcee6f52a6354644ed4aa",
+          "size": 129570,
+          "type": "image/jpeg",
+          "alt": "Girru mascots collaborating around a sculptural purple code editor."
+        },
+        {
+          "path": "apps/code/media/screenshot-editor-v1.png",
+          "sha256": "d9ae8c001f4c4aff64bd92841986c37754eb6fab08188cf539af51c7f1dca045",
+          "size": 81324,
+          "type": "image/png",
+          "alt": "Actual Code 1.0.1 editor screenshot with a local example TypeScript project."
+        }
+      ]
+    },
+    {
+      "id": "genvr",
+      "kind": "app",
+      "source": "girru",
+      "name": "GenVR",
+      "summary": "3D worlds for your agents.",
+      "description": "Build 3D spaces, walk through them with your team and publish them when you choose. It includes a local MCP server, so your agents can build worlds and act in them from chat, with the tools you grant them. GenVR is added to this computer from its reviewed app archive. Your worlds and account connection stay when the app is removed.",
+      "icon": "globe",
+      "maker": "Girru",
+      "verified": true,
+      "version": "0.3.0-preview.26",
+      "updated": "2026-12-16",
+      "category": "worlds",
+      "permissions": [
+        "Adds the GenVR app to this computer",
+        "Uses your GenVR account connection",
+        "Publishes a space only when you choose to"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      },
+      "runtime": {
+        "version": "0.3.0-preview.26",
+        "protocolVersion": 1,
+        "archives": {
+          "darwin-arm64": {
+            "url": "https://github.com/Dpro-at/genvr-world-sdk/releases/download/v0.3.0-preview.26/3d-world-sdk-0.3.0-preview.26.tgz",
+            "sha256": "8032f5b685bbcbdab33d9d22b37c79c63b9562e1a60f70e228d65c08be8a5e3e",
+            "size": 181577814
+          },
+          "darwin-x64": {
+            "url": "https://github.com/Dpro-at/genvr-world-sdk/releases/download/v0.3.0-preview.26/3d-world-sdk-0.3.0-preview.26.tgz",
+            "sha256": "8032f5b685bbcbdab33d9d22b37c79c63b9562e1a60f70e228d65c08be8a5e3e",
+            "size": 181577814
+          },
+          "win32-x64": {
+            "url": "https://github.com/Dpro-at/genvr-world-sdk/releases/download/v0.3.0-preview.26/3d-world-sdk-0.3.0-preview.26.tgz",
+            "sha256": "8032f5b685bbcbdab33d9d22b37c79c63b9562e1a60f70e228d65c08be8a5e3e",
+            "size": 181577814
+          },
+          "linux-x64": {
+            "url": "https://github.com/Dpro-at/genvr-world-sdk/releases/download/v0.3.0-preview.26/3d-world-sdk-0.3.0-preview.26.tgz",
+            "sha256": "8032f5b685bbcbdab33d9d22b37c79c63b9562e1a60f70e228d65c08be8a5e3e",
+            "size": 181577814
+          }
+        }
+      },
+      "iconImage": {
+        "path": "apps/genvr/media/icon.gif",
+        "sha256": "5e1dcfb8311888c27f8d3a566fa027d0eb15075b9f6b0c62cee81f2e4511151c",
+        "size": 66476,
+        "type": "image/gif"
+      },
+      "images": [
+        {
+          "path": "apps/genvr/media/cover.jpg",
+          "sha256": "2ee4d3d4bc3967602d8c13677d1f6ed11699ae7980317c81f1a248579a5e7011",
+          "size": 351240,
+          "type": "image/jpeg",
+          "alt": "GenVR World SDK cover with illustrated voxel, stylized 3D and realistic environments, by Dpro."
+        },
+        {
+          "path": "apps/genvr/media/studio-voxel.jpg",
+          "sha256": "e9a1e179ab15d9597c3c016be72aa8b6c701dfb7e70dd040d0ba60f3ec3db506",
+          "size": 198656,
+          "type": "image/jpeg",
+          "alt": "Actual GenVR Studio 0.3.0-preview.22 screenshot: Build tools, a voxel starter world with a lake and robot, and the Properties panel."
+        },
+        {
+          "path": "apps/genvr/media/studio-library.jpg",
+          "sha256": "6e5641952a795daeda248bf1d0753c6649039329f1f854797b291621dd5e13a3",
+          "size": 229310,
+          "type": "image/jpeg",
+          "alt": "Actual GenVR Studio 0.3.0-preview.22 screenshot: the Items library with voxel trees, rocks, furniture and buildings beside the world viewport."
+        },
+        {
+          "path": "apps/genvr/media/worlds.jpg",
+          "sha256": "7df8660a9d330f33a33f7fd77fa3c9fa96e31aa513b839b5de028724d00470de",
+          "size": 525879,
+          "type": "image/jpeg",
+          "alt": "World-building artwork showing a river connecting a voxel village, a stylized bridge and a realistic alpine forest."
+        },
+        {
+          "path": "apps/genvr/media/icon.gif",
+          "sha256": "5e1dcfb8311888c27f8d3a566fa027d0eb15075b9f6b0c62cee81f2e4511151c",
+          "size": 66476,
+          "type": "image/gif",
+          "alt": "Animated GenVR globe icon."
+        }
+      ]
+    },
+    {
+      "id": "seo",
+      "kind": "app",
+      "source": "girru",
+      "name": "Marketing",
+      "summary": "Connect SEO Agent reports and approved social publishing.",
+      "description": "Connect your existing SEO Agent account using OAuth. Read its sites and Search Console reports, view social connections, and prepare explicitly approved social posts through its MCP tools. Publishing requires separate permission, host configuration and platform approval. Existing local SEO records are preserved. No account connection or publication happens when adding the app.",
+      "icon": "search",
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.2.2",
+      "updated": "2026-11-27",
+      "category": "marketing",
+      "permissions": [
+        "Connects only to SEO Agent, and to a local development origin only when the operator explicitly enables it",
+        "Stores each user's SEO Agent OAuth connection encrypted through Girru",
+        "Reads selected-workspace website reports and social connection status",
+        "Adds optional publication tools requiring per-call approval and explicit SEO Agent write permission"
+      ],
+      "worksWith": [
+        "SEO Agent",
+        "agent-connect-dpro"
+      ],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      },
+      "package": {
+        "files": [
+          {
+            "path": "README.md",
+            "sha256": "1bb242cfcecc8cedd8e69fa5c7bd4d47978b92985277af2346cc25ff37f2f3e5",
+            "size": 5567
+          },
+          {
+            "path": "agentplayer.plugin.json",
+            "sha256": "518b7df177e4d437486afebfdfc41aaf305bc7e0b37a49bcd6c382f0f9f1a58a",
+            "size": 610
+          },
+          {
+            "path": "index.js",
+            "sha256": "1edc9e3d3bb29fe931772f4f045c76018fe3fa8edbee2c9bc0b05246662ee38c",
+            "size": 3195
+          },
+          {
+            "path": "migrations/001_seo_core.sql",
+            "sha256": "ee078ee16d60b6a0532cffcf6cc9e72364996efe97736ce1cccfa19e706c77ea",
+            "size": 3242
+          },
+          {
+            "path": "migrations/002_search_console.sql",
+            "sha256": "056347229fe40a13a7350e0418739c766c09071202601e446d151c854f149177",
+            "size": 1587
+          },
+          {
+            "path": "migrations/003_settings.sql",
+            "sha256": "54182d62e6eb4500e61170b8fdba83b74aabab90269ab0c310d0d71b334e454e",
+            "size": 968
+          },
+          {
+            "path": "src/marketing-runtime.js",
+            "sha256": "fc3b67ae011f3fcd04e7abac6771282db7edb266710722a0c83c91e36ed0c369",
+            "size": 2523
+          },
+          {
+            "path": "src/marketing.js",
+            "sha256": "76d45bc2dfa673fcbfb6c1a3e309f07966c34828dd1f69281ba4eb56934d207c",
+            "size": 12131
+          },
+          {
+            "path": "src/oauth.js",
+            "sha256": "6568fc51b17235d40a76857dba4327841aca31228b1a396053f8f4ee3e1b57ee",
+            "size": 9484
+          },
+          {
+            "path": "src/routes.js",
+            "sha256": "1506d382a4a94c0074d9ee696fa1fa0cd127e6b6bafb900bd559e93842fbb978",
+            "size": 13153
+          },
+          {
+            "path": "src/scrapers/base.js",
+            "sha256": "dc30a979c535224c47d7094f724c0f976d6a528e0ae671d08cc0126acd82625e",
+            "size": 2900
+          },
+          {
+            "path": "src/scrapers/hasdata.js",
+            "sha256": "fe92d65dbd978e373f69695e49578c928d7632a8e05158a4c2828f9a70d96ca7",
+            "size": 1205
+          },
+          {
+            "path": "src/scrapers/index.js",
+            "sha256": "f55ca6841a0984f2a342dd41b96a2556adc700ad547ee85d4ce967d9baaee37e",
+            "size": 3136
+          },
+          {
+            "path": "src/scrapers/scrapingant.js",
+            "sha256": "557c107e7a3de28b52a0bc3217a2fff7b0e58196011dd9cc4ea02c8dedd50604",
+            "size": 1560
+          },
+          {
+            "path": "src/scrapers/scrapingrobot.js",
+            "sha256": "b7476f9746b4a7303efb43b9793b255bddec0662de404713ac042a86fe3c0e41",
+            "size": 1620
+          },
+          {
+            "path": "src/scrapers/searchapi.js",
+            "sha256": "4ef655a9e6780d7214ef45f1df65f11580b4a749eda8c9d213f1a4cd2b9c2d04",
+            "size": 1128
+          },
+          {
+            "path": "src/scrapers/serpapi.js",
+            "sha256": "e863570f4e8bae2bfd4fc394ad67246dc5922267c713ca7486dda28f75c72ba0",
+            "size": 1090
+          },
+          {
+            "path": "src/scrapers/serper.js",
+            "sha256": "539a5d76891ad482caf34df71b296a0ccc4580da8daa847f277a86ee7037baf2",
+            "size": 1112
+          },
+          {
+            "path": "src/scrapers/serply.js",
+            "sha256": "816bc4dac4fc10bfb87b289b1eac6acc8fc1f6944cc7cab6b2f89428d7ca955e",
+            "size": 1074
+          },
+          {
+            "path": "src/scrapers/spaceserp.js",
+            "sha256": "2ad4b40d7467f6df2eb7319a6383ae5fc95dac372b2d2480e4948a443d8486e0",
+            "size": 1036
+          },
+          {
+            "path": "src/scrapers/valueserp.js",
+            "sha256": "3f084a494379e101eb5777e54fb07439dbac38696ea0ffcd5b1e41d5e327e8f3",
+            "size": 1078
+          },
+          {
+            "path": "src/services/ai-service.js",
+            "sha256": "47e8500c436e7f69db60a14b94903466b59a44df67716a73f04e772ce0acfd11",
+            "size": 2328
+          },
+          {
+            "path": "src/services/gsc-service.js",
+            "sha256": "bd201518092d3c0d41e41214c1f1ed84dc20ca16970248e82833306d1e9a2318",
+            "size": 2278
+          },
+          {
+            "path": "src/services/scraper-service.js",
+            "sha256": "366915ec5db192daff6ace04a625d66a5413b8f2f0ba350c6645a64dcc8040fd",
+            "size": 10370
+          },
+          {
+            "path": "src/services/wordpress-service.js",
+            "sha256": "28be3f9405a36255e4ee399aa61760385f3c9b4abfd748463f7d7f6d3c0332e0",
+            "size": 1467
+          },
+          {
+            "path": "src/tools.js",
+            "sha256": "39fd9924ac4ff4e465c160f38bcf072a14c9ef47e5cbaa34b1a14f9a8323d1bf",
+            "size": 14026
+          },
+          {
+            "path": "src/utils/countries.js",
+            "sha256": "ed4fc01c16230e33765e180b69fd5fa93b887c643f66ca2772165c2557f9fbdb",
+            "size": 1790
+          }
+        ],
+        "sha256": "8c87ce5cce36f9ab1e0ec9b9b9fa45b768605d8815301772bb7951d9f4e1c198"
+      },
+      "images": [
+        {
+          "path": "apps/seo/media/cover-v1.jpg",
+          "sha256": "9d3cdfd46f3abcd78741e419e9b411e7596bc32228bd1c79aa52cdeba739f35a",
+          "size": 134676,
+          "type": "image/jpeg",
+          "alt": "Girru mascots planning content around a calendar and campaign desk."
+        },
+        {
+          "path": "apps/seo/media/screenshot-workspace-v1.png",
+          "sha256": "faff69eabf17aabb989c1e0039a81daae067f6ecf64ff1986c2eccb0423c1321",
+          "size": 71194,
+          "type": "image/png",
+          "alt": "Marketing interface screenshot: the original application component connected to a separate real Girru backend, showing its account connection screen with no connected marketing account."
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "kind": "app",
+      "source": "girru",
+      "name": "Terminal",
+      "summary": "Your shell next to your agents.",
+      "description": "A terminal inside Girru for the owner, next to the chats and the task board. Agents never get it by adding the app.",
+      "icon": "terminal",
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Runs commands you type, on this computer, as you"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      },
+      "images": [
+        {
+          "path": "apps/terminal/media/cover-v1.jpg",
+          "sha256": "40861137f18be0aebbe4480d71e814d2e6c8a7bfa26a8e4715b6637ec054c286",
+          "size": 90432,
+          "type": "image/jpeg",
+          "alt": "A golden and purple Girru mascot beside a sculptural command prompt."
+        },
+        {
+          "path": "apps/terminal/media/screenshot-workspace-v1.png",
+          "sha256": "d1cf18c077084231be68a74a4c15b3420079e07ab175bbef76fbcc517e486cbf",
+          "size": 47480,
+          "type": "image/png",
+          "alt": "Actual Girru Terminal screenshot: a real local shell running a small example Node.js task list in a separate demonstration workspace."
+        }
+      ]
+    },
+    {
+      "id": "waf-security",
+      "kind": "app",
+      "source": "girru",
+      "name": "Security",
+      "summary": "Watch the security of the servers and sites you own — scans, findings and a server overview.",
+      "description": "One place for the security of what you own. Add a server or a site you own and Security checks its open ports and services, TLS and certificate, security headers and CORS, and firewall behaviour, then lists findings with evidence and a fix hint and lets you retest. A self-audit checks this Girru’s own headers, sign-in and rate limits. Campaigns repeat a check on a schedule and track its score over time. Defensive only: it tests owned or authorized targets, never attacks, and never scans anything you have not added. Replaces the separate Server Monitor and WAF Security previews.",
+      "icon": "shield",
+      "maker": "Girru",
+      "verified": true,
+      "version": "2.0.0",
+      "updated": "2026-11-18",
+      "category": "developer",
+      "permissions": [
+        "Scans only the servers and sites you add and confirm you own or may test",
+        "Refuses local and private network addresses unless you allow them in Settings",
+        "Keeps your assets, findings, evidence and campaigns in its own tables",
+        "Runs your scheduled campaigns in the background",
+        "Sends requests to this Girru’s own address when you run a self-audit",
+        "Adds a waf_scan tool your agents can use once you allow them"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      },
+      "package": {
+        "files": [
+          {
+            "path": "README.md",
+            "sha256": "e86c596201c3ad3b8fade5e1337228ee1f2fcd1e1c4cc9a2e7e149f81adda104",
+            "size": 4370
+          },
+          {
+            "path": "SENSOR.md",
+            "sha256": "a1e9c30e24a59fea9f5e542306304ae97f9a6dc1c63cc058272d8beb98871e00",
+            "size": 4241
+          },
+          {
+            "path": "agentplayer.plugin.json",
+            "sha256": "1e328b2ddf564bf3e9f8bdb0507953e3b3529cd734ee6f165bd7bd5ea7cb58b5",
+            "size": 745
+          },
+          {
+            "path": "index.js",
+            "sha256": "e2127c7042f322dbe2cfcfccd4bda9bac801ca16ba5a70f6abf465858d164f78",
+            "size": 2841
+          },
+          {
+            "path": "migrations/001_waf_scans.sql",
+            "sha256": "76f323cb4418aa247c3368f2f3428b9a152a682cfffa456d77d9d8f4ce807cbe",
+            "size": 1125
+          },
+          {
+            "path": "migrations/002_waf_rate_limits.sql",
+            "sha256": "6056ee1a9dc566fd0c673c719ca4f7abd94efeab98fd709bc4940456fe128eb9",
+            "size": 509
+          },
+          {
+            "path": "migrations/003_waf_payload_library.sql",
+            "sha256": "3b99c7699515bb91ac27260f4e0c017f3e720681d754c4491acefa8fd9c394ad",
+            "size": 987
+          },
+          {
+            "path": "migrations/004_waf_campaigns.sql",
+            "sha256": "22008b3a24352a38d159a664fa7612026db7b5427329cc45d22c98abf93313df",
+            "size": 5330
+          },
+          {
+            "path": "migrations/005_waf_assets.sql",
+            "sha256": "7ee90b831bf3d017308983cbbaba9846f166497377b16af2f60c402dd9c4d1b8",
+            "size": 2339
+          },
+          {
+            "path": "migrations/006_waf_findings.sql",
+            "sha256": "8f19f4f1044bd2700bf7a65588ca8309ed36dffbc933d77bfccb6522a51fa980",
+            "size": 4807
+          },
+          {
+            "path": "migrations/007_waf_coverage.sql",
+            "sha256": "ee456e5f64216244cb1c6c950f52952d62167e827ca717288bf8229b47300331",
+            "size": 1308
+          },
+          {
+            "path": "migrations/008_waf_sensor.sql",
+            "sha256": "9ff169ac2f0bfebbb0647785d3a753219a12eebf295ab73fc9d721b9e020e5c3",
+            "size": 2515
+          },
+          {
+            "path": "sensor/girru-sensor.mjs",
+            "sha256": "4f16a19d55adf959d272b094b72789694a9ee91bdd97b4c53f31949947b7eac1",
+            "size": 4766
+          },
+          {
+            "path": "src/campaign-service.js",
+            "sha256": "77c97e9e0dc33006ab27b75f8ef8b94871aac869e74c4eae5cc91c23e92b7d42",
+            "size": 22351
+          },
+          {
+            "path": "src/coverage.js",
+            "sha256": "d4d58671680e42f0d8493fe32048382ba8d3c93ee78b252a96215f8a9b221694",
+            "size": 1840
+          },
+          {
+            "path": "src/cve-hint.js",
+            "sha256": "d759966768acbd0a2c5caff44f2c05ad1f4238aac8da5afef7c8df258e88ec17",
+            "size": 2663
+          },
+          {
+            "path": "src/engine.js",
+            "sha256": "53190fc1d07243e71a45a76b7012bbf186ffbd194472a54e45f5b502d8f90b5e",
+            "size": 23473
+          },
+          {
+            "path": "src/evidence.js",
+            "sha256": "b478479ca34e84c282a76daa815000c23290ec1a163d4024f2fa396caab8bb1d",
+            "size": 3516
+          },
+          {
+            "path": "src/explain.js",
+            "sha256": "19d16a1a44048a1d46c9ad7e75b2e0f64d21dc61df19cd720ff89e81ecd50f5e",
+            "size": 3144
+          },
+          {
+            "path": "src/findings.js",
+            "sha256": "ff69a5047f9a83398562f324ae53a9066436f7d29f38f25052bcff9257e57581",
+            "size": 6241
+          },
+          {
+            "path": "src/headers-audit.js",
+            "sha256": "0127e6bc8a80e0313bff035e4ba10c2c62bc1f01e6c220f81b2bb73130deee39",
+            "size": 4526
+          },
+          {
+            "path": "src/library.js",
+            "sha256": "6da7e552db3210a915d472ffe74bf0330effb5cf5fbf30128a338ae496c4f221",
+            "size": 19413
+          },
+          {
+            "path": "src/net-scan.js",
+            "sha256": "50e833561547560e4622437dec0642213ae5db365d89ca391ef0e1121aa3978b",
+            "size": 5720
+          },
+          {
+            "path": "src/noise.js",
+            "sha256": "59b016d1906c5f24ed27c944855d9a36230856f892d2f20d13b83728a113182b",
+            "size": 2553
+          },
+          {
+            "path": "src/rate-limiter.js",
+            "sha256": "531d41304ec270ce2e1d7c6ef4d5624ef079b029aee64749ccffd3450750b483",
+            "size": 3630
+          },
+          {
+            "path": "src/routes.js",
+            "sha256": "7c7361aa76616d5802c664760631aac84410ce7b9f699070d8ee27faf32fdb49",
+            "size": 19846
+          },
+          {
+            "path": "src/scan-engine.js",
+            "sha256": "d62bed2835f74a0362ceabaf8d34f8a854f41dba0569fb2cc72e64bc65895a84",
+            "size": 10271
+          },
+          {
+            "path": "src/scanner.js",
+            "sha256": "f7f72a3e6290baf5722af523b7415e1e2d178a3391ae98211b4dde4c680855cd",
+            "size": 4066
+          },
+          {
+            "path": "src/scope.js",
+            "sha256": "042a01560b8c393812166252665b8f3069ee54ee10f073eadd464c3175184468",
+            "size": 4943
+          },
+          {
+            "path": "src/scoring.js",
+            "sha256": "8b06ef4ba534ffc21cd4063a23d5dada7d9948b9b9a347cf40b00881b3c0aa2c",
+            "size": 12747
+          },
+          {
+            "path": "src/seed.js",
+            "sha256": "17f385228d2c1101c8575e870507f8d3a4a739df3fa46c8406faf088d3002a72",
+            "size": 1302
+          },
+          {
+            "path": "src/sensor.js",
+            "sha256": "c1008ad6eb8d49f496fa6ff04ebd3fe7c29ac05df927c5630d8236e347dffaf7",
+            "size": 5393
+          },
+          {
+            "path": "src/settings.js",
+            "sha256": "a25e83df54cc9f7d643845dd3ebdda5df3d4e60b4e7e022977065fc7938780e2",
+            "size": 3043
+          },
+          {
+            "path": "src/target.js",
+            "sha256": "f3bc58bedec42638680718d7a213abde81755a9be68537f5dfc43c0455e421bb",
+            "size": 6266
+          },
+          {
+            "path": "src/tls-check.js",
+            "sha256": "1b86a84afc05b8cb7ebb3cc31b10635127e0c2105a23c2c047b54b3193226f22",
+            "size": 4118
+          },
+          {
+            "path": "src/tool.js",
+            "sha256": "25db779e82a1d920313ea6ca12c43995cea6ab7eb261543ea83f61eb1ef470ba",
+            "size": 5247
+          },
+          {
+            "path": "ui/app.css",
+            "sha256": "67bcec59f6e3af66716b1b1116137445efbf057c1560b8a0aa094f778f3fa7d4",
+            "size": 5093
+          },
+          {
+            "path": "ui/app.js",
+            "sha256": "b2e4eaaa92e26c3a5e6c7ffb1f3c93815d25c1e0610124507717d6158a2d41b7",
+            "size": 19404
+          }
+        ],
+        "sha256": "88b2c8b79b293e65e73a316ebee97c3c01879bbf22012c9c2e39854861c0496d"
+      },
+      "images": [
+        {
+          "path": "apps/waf-security/media/cover-v1.jpg",
+          "sha256": "12db09b2b7f184ae706e6a28cdc7263ec7224aa60394bdaeb390b74d395e69b8",
+          "size": 123360,
+          "type": "image/jpeg",
+          "alt": "Girru mascots inspecting a purple shield and monitoring panel."
+        },
+        {
+          "path": "apps/waf-security/media/screenshot-workspace-v1.png",
+          "sha256": "bbb8d3c6c09d3078050f9d925264efed8a5ecaa2c1f6a6a1b894ad5dbaa50260",
+          "size": 53067,
+          "type": "image/png",
+          "alt": "Security interface screenshot: the original published application UI connected to a separate real Girru backend, showing Add server in an empty demo workspace. No targets were added and no scans were run."
+        }
+      ]
+    },
+    {
+      "id": "aimlapi",
+      "kind": "mcp",
+      "source": "girru",
+      "name": "AI/ML API",
+      "summary": "One connection to AI/ML API tools and models: web search and extraction, documents, social data, SEO and media.",
+      "description": "Gives your agents the tools of your AI/ML API account through one remote MCP server: web search, site crawling, page extraction to Markdown or JSON, sitemaps and screenshots; document parsing with OCR for scans; X, Reddit, Instagram, TikTok, YouTube, LinkedIn jobs and the Meta Ad Library; SEO data; chat and reasoning models, image, video, music and speech models, speech-to-text and embeddings. Add it in MCP connections as a remote server: address https://mcp.aimlapi.com/mcp (streamable HTTP), with the header Authorization: Bearer <your AI/ML API key> (create a key at https://aimlapi.com/app/keys). The connection starts switched off, and you choose which agents may use which tools. Listing it in the Store is free. Model lookups and account checks are free; chat, media and tool runs are billed pay-as-you-go to your own AI/ML API account and paid directly to AI/ML API. Girru takes no part in billing. Docs: https://docs.aimlapi.com/quickstart/mcp",
+      "icon": null,
+      "maker": "AI/ML API",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-12-10",
+      "category": "developer",
+      "permissions": [
+        "Connects only to AI/ML API at mcp.aimlapi.com, with your own AI/ML API key",
+        "Sends the text, links, files and prompts an agent passes to a tool, so the tool can run",
+        "Tool and model runs are billed to your own AI/ML API account",
+        "Reads your AI/ML API account balance and usage",
+        "Gives no tools to an agent until you grant them in Girru"
+      ],
+      "worksWith": [
+        "AI/ML API"
+      ],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "usage",
+        "billedBy": "provider"
+      }
+    },
+    {
+      "id": "health-vietnam",
+      "kind": "mcp",
+      "source": "girru",
+      "name": "Health Vietnam",
+      "summary": "Read-only WHO Asia-Pacific clinical calculators, medical guides, and healthcare directory via remote MCP.",
+      "description": "Connects your agents to the public read-only Health Vietnam Remote MCP endpoint at https://healthvietnam.com/mcp (streamable HTTP, no account or API key required). Agents can search evidence-based medical guides, inspect clinical and quiz methodologies, list topics, recommend clinical tools, run deterministic health metric calculations (such as BMI, BMR, and cardiometabolic formulas tailored for Asia-Pacific references), and search healthcare career listings. All endpoints are educational and non-diagnostic; do not send identifiable personal health information in tool queries.",
+      "icon": null,
+      "maker": "Health Vietnam",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-12-18",
+      "category": "more",
+      "permissions": [
+        "Connects only to Health Vietnam's public read-only MCP endpoint at https://healthvietnam.com/mcp",
+        "Requires no API key or user credentials; all tools are read-only reference lookups and deterministic calculations",
+        "Sends only the user's or agent's explicit search query or numeric calculator parameters (do not send identifiable personal health data)",
+        "Gives no tools to an agent until you enable and allow them in Girru"
+      ],
+      "worksWith": [
+        "Health Vietnam"
+      ],
+      "languages": [
+        "English",
+        "Vietnamese"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "seo-agent",
+      "kind": "mcp",
+      "source": "girru",
+      "name": "SEO Agent",
+      "summary": "SEO Agent tools for any agent: sites, keywords, competitors, content briefs and SEO checks.",
+      "description": "Gives your agents the tools of your SEO Agent account: list your sites, read Search Console and Bing reports, track keywords, follow competitors, find keyword opportunities, write content briefs and check a page's SEO. Add it in MCP connections as a remote server: address https://seo-agent.net/api/mcp (streamable HTTP), signed in with your SEO Agent account (OAuth). The connection starts switched off, and you choose which agents may use which tools. SEO Agent has a free trial; after it, the subscription is paid to SEO Agent from your own account. For the full marketing page with approved social publishing, add the Marketing app instead.",
+      "icon": "search",
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-12-09",
+      "category": "marketing",
+      "permissions": [
+        "Connects only to SEO Agent at seo-agent.net, signed in with your own SEO Agent account",
+        "Reads your sites, Search Console and Bing reports, tracked keywords, competitors and saved posts",
+        "Can add, change or delete tracked keywords, competitors and saved posts, each only with your approval",
+        "Gives no tools to an agent until you grant them in Girru"
+      ],
+      "worksWith": [
+        "SEO Agent"
+      ],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "activity-coaching",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Activity coaching",
+      "summary": "Plan routine adult activity habits, general fitness and comfortable mobility with user-chosen goals, realistic session detail and evidence-aware progress review.",
+      "description": "Plan routine adult activity habits, general fitness and comfortable mobility with user-chosen goals, realistic session detail and evidence-aware progress review. Use for nonclinical movement planning and everyday activity coaching.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "ai-application-engineering",
+      "kind": "skill",
+      "source": "girru",
+      "name": "AI application engineering",
+      "summary": "Build and evaluate applications that use language models, retrieval and bounded tool calls.",
+      "description": "Build and evaluate applications that use language models, retrieval and bounded tool calls. Use for chat/agent features, provider adapters and grounded assistance with explicit user data, authorization and evaluation boundaries.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "analytics-modeling",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Analytics modeling",
+      "summary": "Design and change tested analytical models, dimensional structures and reusable metric definitions with explicit grain and downstream compatibility.",
+      "description": "Design and change tested analytical models, dimensional structures and reusable metric definitions with explicit grain and downstream compatibility. Use for warehouse transformations, dbt models, semantic layers and analytics engineering.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "audio-production",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Audio production",
+      "summary": "Plan,produce and review podcast episodes and spoken-audio deliverables with source-grounded editorial work,recording/editing contracts and inspected output.",
+      "description": "Plan,produce and review podcast episodes and spoken-audio deliverables with source-grounded editorial work,recording/editing contracts and inspected output. Use for podcast production,episode/interview planning,audio assembly or release handoff.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "brand-identity",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Brand identity",
+      "summary": "Develop and maintain a usable visual/verbal brand identity from approved strategy, assets and real applications.",
+      "description": "Develop and maintain a usable visual/verbal brand identity from approved strategy, assets and real applications. Use for identity creation, refreshes, brand guidelines and rollout-ready asset systems.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "calculator",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Calculator",
+      "summary": "Perform mathematical calculations, unit conversions, and solve math problems",
+      "description": "Perform mathematical calculations, unit conversions, and solve math problems",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "communications-operations",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Communications operations",
+      "summary": "Prepare public-relations and internal-change messages with source-grounded claims, audience boundaries and reviewable release packets.",
+      "description": "Prepare public-relations and internal-change messages with source-grounded claims, audience boundaries and reviewable release packets. Drafting does not send or publish messages.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.2",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "compliance-evidence",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Compliance evidence",
+      "summary": "Prepare scoped compliance evidence,requirement mappings,gap findings and owned remediation for authorized human review.",
+      "description": "Prepare scoped compliance evidence,requirement mappings,gap findings and owned remediation for authorized human review. Use for readiness questions,policy/control evidence,initiative triage or evidence-request preparation.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "content-studio",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Content studio",
+      "summary": "Create and revise brand-specific marketing content for articles, social posts, email, landing pages, announcements and customer stories.",
+      "description": "Create and revise brand-specific marketing content for articles, social posts, email, landing pages, announcements and customer stories. Use when a brief needs audience, evidence, voice and channel decisions; not for publishing or sending content without authorization.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.4.0",
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "course-design",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Course design",
+      "summary": "Design or improve a course with explicit learner outcomes, usable instruction, practice, assessments and delivery evidence.",
+      "description": "Design or improve a course with explicit learner outcomes, usable instruction, practice, assessments and delivery evidence. Use for curricula, module materials, rubrics and course alignment reviews.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.2.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-analysis",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Data analysis",
+      "summary": "Answer data questions with defined metrics, reproducible transformations, checked aggregations and bounded conclusions.",
+      "description": "Answer data questions with defined metrics, reproducible transformations, checked aggregations and bounded conclusions. Use for CSV/table profiling, trend and segment analysis, metric investigation and analytical reports; not for automatically changing source data or training a model without a relevant request.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.2.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-governance",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Data governance",
+      "summary": "Build practical data ownership, classification, lineage, quality and lifecycle controls with evidence-backed responsibilities and reviewable policy gaps.",
+      "description": "Build practical data ownership, classification, lineage, quality and lifecycle controls with evidence-backed responsibilities and reviewable policy gaps. Use for data catalogues, stewardship, access reviews and governance operating models.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-pipelines",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Data pipelines",
+      "summary": "Design, implement and verify bounded ingestion and integration workflows with explicit source contracts, replay semantics, checkpoints and reconciliation.",
+      "description": "Design, implement and verify bounded ingestion and integration workflows with explicit source contracts, replay semantics, checkpoints and reconciliation. Use for batch or streaming ETL/ELT, API synchronization and data integration.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-quality",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Data quality",
+      "summary": "Assess and improve dataset fitness for a defined use through grain-aware profiling, source reconciliation, actionable quality checks and verified remediation.",
+      "description": "Assess and improve dataset fitness for a defined use through grain-aware profiling, source reconciliation, actionable quality checks and verified remediation. Use for quality investigations, data acceptance and reliability controls.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "database-engineering",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Database engineering",
+      "summary": "Design and maintain relational database schemas, transactions, recovery procedures and measured query performance.",
+      "description": "Design and maintain relational database schemas, transactions, recovery procedures and measured query performance. Use for database development, administration, migrations and performance investigations in the existing engine.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "evidence-research",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Evidence research",
+      "summary": "Investigate substantial questions, compare alternatives and verify consequential claims using traceable evidence.",
+      "description": "Investigate substantial questions, compare alternatives and verify consequential claims using traceable evidence. Use for research briefs, technology or supplier comparisons and disputed factual questions; ordinary rewriting does not require a research workflow.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "financial-operations",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Financial operations",
+      "summary": "Prepare accounting workpapers, budgets and financial reports with explicit entity/period/framework, source reconciliation, traceable calculations and review status.",
+      "description": "Prepare accounting workpapers, budgets and financial reports with explicit entity/period/framework, source reconciliation, traceable calculations and review status. Use for journal preparation, reconciliations, variance analysis and reporting drafts.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "frontend-delivery",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Frontend delivery",
+      "summary": "Implement or refine a real frontend flow using the existing product architecture, design system and data contracts.",
+      "description": "Implement or refine a real frontend flow using the existing product architecture, design system and data contracts. Use for working application interfaces, responsive states and accessible interaction; not merely a visual mockup or an unrequested redesign.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "game-production",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Game production",
+      "summary": "Develop and verify a playable game feature in the existing engine, including simulation, input, state, assets and target performance.",
+      "description": "Develop and verify a playable game feature in the existing engine, including simulation, input, state, assets and target performance. Use for gameplay slices, save/load, level interactions and game debugging.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "worlds",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "genvr-character-builder",
+      "kind": "skill",
+      "source": "girru",
+      "name": "GenVR agent appearance",
+      "summary": "Plan simple agent avatars and respect the supported GenVR character capabilities",
+      "description": "Plan simple agent avatars and respect the supported GenVR character capabilities",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "worlds",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "genvr-team",
+      "kind": "skill",
+      "source": "girru",
+      "name": "GenVR team coordination",
+      "summary": "Coordinate assigned agents working on a GenVR space without overlapping edits",
+      "description": "Coordinate assigned agents working on a GenVR space without overlapping edits",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "worlds",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "genvr-world-builder",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Local GenVR space builder",
+      "summary": "Build and verify local GenVR spaces through explicitly granted authoring tools",
+      "description": "Build and verify local GenVR spaces through explicitly granted authoring tools",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "worlds",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "github",
+      "kind": "skill",
+      "source": "girru",
+      "name": "GitHub",
+      "summary": "Manage GitHub repositories, issues, and pull requests using the gh CLI",
+      "description": "Manage GitHub repositories, issues, and pull requests using the gh CLI",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "infrastructure-operations",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Infrastructure operations",
+      "summary": "Plan, review and troubleshoot cloud infrastructure, container platforms, DNS and delivery pipelines.",
+      "description": "Plan, review and troubleshoot cloud infrastructure, container platforms, DNS and delivery pipelines. Use for infrastructure changes, IaC plans, rollout diagnosis, DNS records or CI/CD operations with explicit target and evidence boundaries.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.2.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "json-render",
+      "kind": "skill",
+      "source": "girru",
+      "name": "json-render",
+      "summary": "Generate rich interactive UI specs that render as React components in the chat interface.",
+      "description": "Generate rich interactive UI specs that render as React components in the chat interface. Use when the user asks for charts, tables, dashboards, metrics, comparisons, timelines, or any structured data visualization. Output a ```spec block after your text response.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "language-coaching",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Language coaching",
+      "summary": "Teach and practice a learner-selected language through level-appropriate tasks, specific feedback and observed progress.",
+      "description": "Teach and practice a learner-selected language through level-appropriate tasks, specific feedback and observed progress. Use for language lessons, Arabic learning and purposeful conversation practice.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.2.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "learning-support",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Learning support",
+      "summary": "Coach study and teach mathematics,programming or science through task-specific diagnosis,verified explanations,learner practice and evidence of transfer.",
+      "description": "Coach study and teach mathematics,programming or science through task-specific diagnosis,verified explanations,learner practice and evidence of transfer. Use for learning plans,concept help,worked examples and educational feedback.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "legal-work",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Legal work",
+      "summary": "Prepare source-grounded contract reviews and jurisdiction-aware legal research with traceable issues,drafting and verification limits.",
+      "description": "Prepare source-grounded contract reviews and jurisdiction-aware legal research with traceable issues,drafting and verification limits. Use for agreement analysis,negotiation preparation,authority research or legal memo drafts for responsible review.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "mobile-delivery",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Mobile delivery",
+      "summary": "Implement and verify mobile application features in the existing iOS, Android or cross-platform stack, accounting for lifecycle, device state, connectivity and platform capabilities.",
+      "description": "Implement and verify mobile application features in the existing iOS, Android or cross-platform stack, accounting for lifecycle, device state, connectivity and platform capabilities.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "note-taking",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Note Taking",
+      "summary": "Create, manage, and search personal notes",
+      "description": "Create, manage, and search personal notes",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "observability-engineering",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Observability engineering",
+      "summary": "Design and review service signals, telemetry pipelines, queries, dashboards and actionable alerts.",
+      "description": "Design and review service signals, telemetry pipelines, queries, dashboards and actionable alerts. Use for missing telemetry, noisy alerts, SLI/SLO proposals, metrics/log/trace diagnosis or observability acceptance.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "operations-delivery",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Operations delivery",
+      "summary": "Analyze inventory and processes, coordinate or manage projects, trace business requirements, prepare executive assistance, purchasing and scheduling work with explicit evidence and commitment boundari",
+      "description": "Analyze inventory and processes, coordinate or manage projects, trace business requirements, prepare executive assistance, purchasing and scheduling work with explicit evidence and commitment boundaries.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.2.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "people-operations",
+      "kind": "skill",
+      "source": "girru",
+      "name": "People operations",
+      "summary": "Prepare employee onboarding,people-process work and structured recruitment support using current policy,job-related evidence and scoped private records.",
+      "description": "Prepare employee onboarding,people-process work and structured recruitment support using current policy,job-related evidence and scoped private records. Use for HR checklists,policy cases,candidate workflow and workforce reporting.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "product-management",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Product management",
+      "summary": "Frame product discovery, prioritization and requirements around evidence, outcomes and decision ownership.",
+      "description": "Frame product discovery, prioritization and requirements around evidence, outcomes and decision ownership. Use for product decisions and outcome roadmaps, not automatic tracker updates or releases.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.1",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "recovery-engineering",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Recovery engineering",
+      "summary": "Design backup coverage, recovery objectives and evidence-based restore exercises for stateful systems.",
+      "description": "Design backup coverage, recovery objectives and evidence-based restore exercises for stateful systems. Use for backup reviews, restore runbooks, recovery drills or recovery readiness questions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "sales-delivery",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Sales delivery",
+      "summary": "Prepare account plans, qualification, pipeline operations, sales conversations and evidence-backed tender responses from authorized records.",
+      "description": "Prepare account plans, qualification, pipeline operations, sales conversations and evidence-backed tender responses from authorized records. Drafting does not contact customers, change CRM records or submit bids.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "search-visibility",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Search visibility",
+      "summary": "Audit organic search visibility using traceable crawl, rendering, indexing and query evidence; produce prioritized fixes and measurement plans.",
+      "description": "Audit organic search visibility using traceable crawl, rendering, indexing and query evidence; produce prioritized fixes and measurement plans. Use for technical SEO, content discovery, local or international search diagnosis.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "security-engineering",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Security engineering",
+      "summary": "Review application, cloud, data and cryptographic security with evidence-backed findings, explicit test authority and practical remediation verification.",
+      "description": "Review application, cloud, data and cryptographic security with evidence-backed findings, explicit test authority and practical remediation verification. Use for defensive security assessments and specifically authorized penetration-test planning.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.2.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "service-engineering",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Service engineering",
+      "summary": "Implement backend services, API integrations and complete application slices with explicit contracts, authorization, durable effects and consumer recovery.",
+      "description": "Implement backend services, API integrations and complete application slices with explicit contracts, authorization, durable effects and consumer recovery. Use for service endpoints, external clients and connected frontend/backend features.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "social-planning",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Social planning",
+      "summary": "Plan and maintain evidence-backed social content calendars, channel adaptations and publishing handoffs.",
+      "description": "Plan and maintain evidence-backed social content calendars, channel adaptations and publishing handoffs. Use for campaigns, recurring editorial operations and performance learning across social channels.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.3.0",
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "statistical-modeling",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Statistical modeling",
+      "summary": "Design and evaluate statistical or predictive analyses with explicit estimands, leakage-aware splits, appropriate baselines, uncertainty and reproducible evaluation.",
+      "description": "Design and evaluate statistical or predictive analyses with explicit estimands, leakage-aware splits, appropriate baselines, uncertainty and reproducible evaluation. Use for data science, model comparisons and inferential studies.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "summarize",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Summarize",
+      "summary": "Summarize text, articles, documents, and web pages using AI",
+      "description": "Summarize text, articles, documents, and web pages using AI",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "support-delivery",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Support delivery",
+      "summary": "Prepare customer onboarding, support diagnosis, knowledge-base content and knowledge lifecycle/retrieval plans from scoped evidence.",
+      "description": "Prepare customer onboarding, support diagnosis, knowledge-base content and knowledge lifecycle/retrieval plans from scoped evidence. No account action, source ingestion or publication is implied.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.2.0",
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "system-architecture",
+      "kind": "skill",
+      "source": "girru",
+      "name": "System architecture",
+      "summary": "Design or evaluate software architecture using observed system boundaries, measurable requirements, explicit tradeoffs and migration/verification plans.",
+      "description": "Design or evaluate software architecture using observed system boundaries, measurable requirements, explicit tradeoffs and migration/verification plans. Use for system designs and consequential technical decisions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "technical-documentation",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Technical documentation",
+      "summary": "Create and maintain task-oriented technical documentation grounded in source, observed behavior and a named product version.",
+      "description": "Create and maintain task-oriented technical documentation grounded in source, observed behavior and a named product version. Use for API guides, quickstarts, runbooks, architecture records and documentation migrations.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "test-automation",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Test automation",
+      "summary": "Build and maintain meaningful automated tests in the existing runner, choosing the correct boundary, isolated fixtures, useful assertions and diagnosable execution.",
+      "description": "Build and maintain meaningful automated tests in the existing runner, choosing the correct boundary, isolated fixtures, useful assertions and diagnosable execution. Use for regression harnesses, suite reliability and CI test improvements.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "three-d-production",
+      "kind": "skill",
+      "source": "girru",
+      "name": "3D production",
+      "summary": "Create, refine and deliver 3D assets or scenes against explicit geometry, material, scale and target-runtime contracts.",
+      "description": "Create, refine and deliver 3D assets or scenes against explicit geometry, material, scale and target-runtime contracts. Use for modeling, asset cleanup, render preparation and export verification.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "worlds",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "translation-delivery",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Translation delivery",
+      "summary": "Translate and review meaning, terminology and protected tokens, including contextual software localisation/localization and locale QA.",
+      "description": "Translate and review meaning, terminology and protected tokens, including contextual software localisation/localization and locale QA. Text review does not certify rendered behavior or invoke external translation services.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.1.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "user-research",
+      "kind": "skill",
+      "source": "girru",
+      "name": "User research",
+      "summary": "Plan and synthesize decision-focused user research with appropriate methods, traceable observations and explicit sampling and inference limits.",
+      "description": "Plan and synthesize decision-focused user research with appropriate methods, traceable observations and explicit sampling and inference limits. Use for research plans, interview guides, usability studies and evidence-based findings.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "visual-communication",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Visual communication",
+      "summary": "Create and deliver graphic compositions, illustrations and motion pieces with clear message hierarchy, coherent craft and verified output contracts.",
+      "description": "Create and deliver graphic compositions, illustrations and motion pieces with clear message hierarchy, coherent craft and verified output contracts. Use for visual assets, editorial artwork, storyboards and motion-design handoffs.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.2.0",
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "weather",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Weather",
+      "summary": "Get weather forecast for any location worldwide using wttr.in",
+      "description": "Get weather forecast for any location worldwide using wttr.in",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "web-quality",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Web quality",
+      "summary": "Verify web application behavior through reproducible scenarios, browser observations and state readback.",
+      "description": "Verify web application behavior through reproducible scenarios, browser observations and state readback. Use for feature acceptance, bug reproduction, regression checks and UI defect reports; not for claiming correctness from screenshots or a successful server response alone.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": "1.0.1",
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "web-search",
+      "kind": "skill",
+      "source": "girru",
+      "name": "Web Search",
+      "summary": "Search the web and retrieve information from websites",
+      "description": "Search the web and retrieve information from websites",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "Written guidance only: it never gives tools, connections or memory"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "3d-artist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "3D artist",
+      "summary": "Perform 3d artist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform 3d artist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "account-manager",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Account manager",
+      "summary": "Perform account manager work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform account manager work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "accountant",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Accountant",
+      "summary": "Perform accountant work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform accountant work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "activity-and-habits-coach",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Activity and habits coach",
+      "summary": "Perform activity and habits coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform activity and habits coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "ai-application-developer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "AI application developer",
+      "summary": "Perform ai application developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform ai application developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "analytics-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Analytics engineer",
+      "summary": "Perform analytics engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform analytics engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "animation-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Animation specialist",
+      "summary": "Perform animation specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform animation specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "api-integration-developer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "API integration developer",
+      "summary": "Perform api integration developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform api integration developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "application-security-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Application security specialist",
+      "summary": "Perform application security specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform application security specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "arabic-teacher",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Arabic teacher",
+      "summary": "Perform arabic teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform arabic teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "authorized-penetration-tester",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Authorized penetration tester",
+      "summary": "Perform authorized penetration tester work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform authorized penetration tester work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "backend-developer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Backend developer",
+      "summary": "Perform backend developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform backend developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "backup-and-recovery-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Backup and recovery specialist",
+      "summary": "Perform backup and recovery specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform backup and recovery specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "brand-designer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Brand designer",
+      "summary": "Perform brand designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform brand designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "brand-strategist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Brand strategist",
+      "summary": "Perform brand strategist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform brand strategist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "budget-analyst",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Budget analyst",
+      "summary": "Perform budget analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform budget analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "business-intelligence-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Business intelligence specialist",
+      "summary": "Perform business intelligence specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform business intelligence specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "campaign-analyst",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Campaign analyst",
+      "summary": "Perform campaign analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform campaign analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "cloud-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Cloud engineer",
+      "summary": "Perform cloud engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform cloud engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "cloud-security-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Cloud security specialist",
+      "summary": "Perform cloud security specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform cloud security specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "community-manager",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Community manager",
+      "summary": "Perform community manager work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform community manager work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "compliance-assistant",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Compliance assistant",
+      "summary": "Perform compliance assistant work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform compliance assistant work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "container-platform-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Container platform engineer",
+      "summary": "Perform container platform engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform container platform engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "content-creator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Content creator",
+      "summary": "Perform content creator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform content creator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "contract-assistant",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Contract assistant",
+      "summary": "Perform contract assistant work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform contract assistant work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "conversation-tutor",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Conversation tutor",
+      "summary": "Perform conversation tutor work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform conversation tutor work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "copywriter",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Copywriter",
+      "summary": "Perform copywriter work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform copywriter work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "course-designer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Course designer",
+      "summary": "Perform course designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform course designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "customer-onboarding-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Customer onboarding specialist",
+      "summary": "Perform customer onboarding specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform customer onboarding specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "customer-support-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Customer support specialist",
+      "summary": "Perform customer support specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform customer support specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-analyst",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Data analyst",
+      "summary": "Perform data analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform data analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Data engineer",
+      "summary": "Perform data engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform data engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-governance-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Data governance specialist",
+      "summary": "Perform data governance specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform data governance specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-integration-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Data integration specialist",
+      "summary": "Perform data integration specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform data integration specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-quality-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Data quality specialist",
+      "summary": "Perform data quality specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform data quality specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-scientist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Data scientist",
+      "summary": "Perform data scientist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform data scientist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "data-security-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Data security specialist",
+      "summary": "Perform data security specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform data security specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "database-administrator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Database administrator",
+      "summary": "Perform database administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform database administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "database-developer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Database developer",
+      "summary": "Perform database developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform database developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "database-performance-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Database performance specialist",
+      "summary": "Perform database performance specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform database performance specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "devops-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "DevOps engineer",
+      "summary": "Perform devops engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform devops engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "disaster-recovery-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Disaster recovery specialist",
+      "summary": "Perform disaster recovery specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform disaster recovery specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "dns-administrator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "DNS administrator",
+      "summary": "Perform dns administrator work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform dns administrator work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "editor",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Editor",
+      "summary": "Perform editor work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform editor work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "email-marketing-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Email marketing specialist",
+      "summary": "Perform email marketing specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform email marketing specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "employee-onboarding-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Employee onboarding specialist",
+      "summary": "Perform employee onboarding specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform employee onboarding specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "encryption-and-key-management-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Encryption and key management specialist",
+      "summary": "Perform encryption and key management specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform encryption and key management specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "english-teacher",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "English teacher",
+      "summary": "Perform english teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform english teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "fact-checker",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Fact checker",
+      "summary": "Perform fact checker work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform fact checker work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "financial-reporting-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Financial reporting specialist",
+      "summary": "Perform financial reporting specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform financial reporting specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "fitness-coach",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Fitness coach",
+      "summary": "Perform fitness coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform fitness coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "french-teacher",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "French teacher",
+      "summary": "Perform french teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform french teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "frontend-developer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Frontend developer",
+      "summary": "Perform frontend developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform frontend developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "full-stack-developer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Full-stack developer",
+      "summary": "Perform full-stack developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform full-stack developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "game-developer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Game developer",
+      "summary": "Perform game developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform game developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "german-teacher",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "German teacher",
+      "summary": "Perform german teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform german teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "graphic-designer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Graphic designer",
+      "summary": "Perform graphic designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform graphic designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "identity-and-access-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Identity and access specialist",
+      "summary": "Perform identity and access specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform identity and access specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "illustrator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Illustrator",
+      "summary": "Perform illustrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform illustrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "incident-response-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Incident response specialist",
+      "summary": "Perform incident response specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform incident response specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "inventory-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Inventory specialist",
+      "summary": "Perform inventory specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform inventory specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "invoicing-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Invoicing specialist",
+      "summary": "Perform invoicing specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform invoicing specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "knowledge-base-editor",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Knowledge base editor",
+      "summary": "Perform knowledge base editor work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform knowledge base editor work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "language-teacher",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Language teacher",
+      "summary": "Perform language teacher work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform language teacher work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "lead-qualification-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Lead qualification specialist",
+      "summary": "Perform lead qualification specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform lead qualification specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "learning-coach",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Learning coach",
+      "summary": "Perform learning coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform learning coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "legal-research-assistant",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Legal research assistant",
+      "summary": "Perform legal research assistant work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform legal research assistant work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "linux-administrator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Linux administrator",
+      "summary": "Perform linux administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform linux administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "machine-learning-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Machine learning engineer",
+      "summary": "Perform machine learning engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform machine learning engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "mathematics-tutor",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Mathematics tutor",
+      "summary": "Perform mathematics tutor work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform mathematics tutor work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "mobile-developer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Mobile developer",
+      "summary": "Perform mobile developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform mobile developer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "mobility-coach",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Mobility coach",
+      "summary": "Perform mobility coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform mobility coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "motion-designer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Motion designer",
+      "summary": "Perform motion designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform motion designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "mysql-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "MySQL specialist",
+      "summary": "Perform mysql specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform mysql specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "network-administrator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Network administrator",
+      "summary": "Perform network administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform network administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "network-security-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Network security specialist",
+      "summary": "Perform network security specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform network security specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "observability-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Observability engineer",
+      "summary": "Perform observability engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform observability engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "people-operations-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "People operations specialist",
+      "summary": "Perform people operations specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform people operations specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "podcast-producer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Podcast producer",
+      "summary": "Perform podcast producer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform podcast producer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "postgresql-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "PostgreSQL specialist",
+      "summary": "Perform postgresql specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform postgresql specialist work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "privacy-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Privacy specialist",
+      "summary": "Perform privacy specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform privacy specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "process-analyst",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Process analyst",
+      "summary": "Perform process analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform process analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "professional-skills-trainer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Professional skills trainer",
+      "summary": "Perform professional skills trainer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform professional skills trainer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "programming-teacher",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Programming teacher",
+      "summary": "Perform programming teacher work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform programming teacher work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "project-coordinator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Project coordinator",
+      "summary": "Perform project coordinator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform project coordinator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "purchasing-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Purchasing specialist",
+      "summary": "Perform purchasing specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform purchasing specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "qa-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "QA engineer",
+      "summary": "Perform qa engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform qa engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "recruitment-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Recruitment specialist",
+      "summary": "Perform recruitment specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform recruitment specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "research-analyst",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Research analyst",
+      "summary": "Perform research analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform research analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "sales-operations-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Sales operations specialist",
+      "summary": "Perform sales operations specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform sales operations specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "sales-representative",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Sales representative",
+      "summary": "Perform sales representative work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform sales representative work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "scheduling-coordinator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Scheduling coordinator",
+      "summary": "Perform scheduling coordinator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform scheduling coordinator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "science-tutor",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Science tutor",
+      "summary": "Perform science tutor work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform science tutor work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "scriptwriter",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Scriptwriter",
+      "summary": "Perform scriptwriter work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform scriptwriter work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "security-auditor",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Security auditor",
+      "summary": "Perform security auditor work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform security auditor work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "security-awareness-trainer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Security awareness trainer",
+      "summary": "Perform security awareness trainer work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform security awareness trainer work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "security-operations-analyst",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Security operations analyst",
+      "summary": "Perform security operations analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform security operations analyst work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "seo-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "SEO specialist",
+      "summary": "Perform seo specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform seo specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "server-administrator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Server administrator",
+      "summary": "Perform server administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform server administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "site-reliability-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Site reliability engineer",
+      "summary": "Perform site reliability engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform site reliability engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "social-media-manager",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Social media manager",
+      "summary": "Perform social media manager work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform social media manager work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "software-architect",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Software architect",
+      "summary": "Perform software architect work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform software architect work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "sound-editor",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Sound editor",
+      "summary": "Perform sound editor work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform sound editor work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "spanish-teacher",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Spanish teacher",
+      "summary": "Perform spanish teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform spanish teacher work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "staff-training-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Staff training specialist",
+      "summary": "Perform staff training specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform staff training specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "storage-administrator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Storage administrator",
+      "summary": "Perform storage administrator work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform storage administrator work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "strength-training-coach",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Strength training coach",
+      "summary": "Perform strength training coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform strength training coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "technical-support-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Technical support specialist",
+      "summary": "Perform technical support specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform technical support specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "sales",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "technical-writer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Technical writer",
+      "summary": "Perform technical writer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform technical writer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "test-automation-engineer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Test automation engineer",
+      "summary": "Perform test automation engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform test automation engineer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "translator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Translator",
+      "summary": "Perform translator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform translator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "ui-designer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "UI designer",
+      "summary": "Perform ui designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform ui designer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "ux-researcher",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "UX researcher",
+      "summary": "Perform ux researcher work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform ux researcher work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "video-editor",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Video editor",
+      "summary": "Perform video editor work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform video editor work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "virtual-actor",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Virtual actor",
+      "summary": "Perform virtual actor work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform virtual actor work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "virtual-influencer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Virtual influencer",
+      "summary": "Perform virtual influencer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform virtual influencer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "marketing",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "virtual-presenter",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Virtual presenter",
+      "summary": "Perform virtual presenter work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform virtual presenter work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "voice-performer",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Voice performer",
+      "summary": "Perform voice performer work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform voice performer work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "productivity",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "vulnerability-management-specialist",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Vulnerability management specialist",
+      "summary": "Perform vulnerability management specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform vulnerability management specialist work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "web-hosting-administrator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Web hosting administrator",
+      "summary": "Perform web hosting administrator work within approved scope, document findings and request permission for sensitive actions.",
+      "description": "Perform web hosting administrator work within approved scope, document findings and request permission for sensitive actions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "windows-administrator",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Windows administrator",
+      "summary": "Perform windows administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform windows administrator work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "developer",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    },
+    {
+      "id": "yoga-coach",
+      "kind": "specialty",
+      "source": "girru",
+      "name": "Yoga coach",
+      "summary": "Perform yoga coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "description": "Perform yoga coach work, explain assumptions and deliver practical results within assigned permissions.",
+      "icon": null,
+      "maker": "Girru",
+      "verified": true,
+      "version": null,
+      "updated": "2026-10-29",
+      "category": "more",
+      "permissions": [
+        "A job description: it never gives tools or permissions by itself"
+      ],
+      "worksWith": [],
+      "languages": [
+        "English"
+      ],
+      "pricing": {
+        "model": "free"
+      }
+    }
+  ]
+}
